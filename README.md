@@ -60,15 +60,6 @@ public class Luca {
   <img src="https://skillicons.dev/icons?i=git,docker,linux,kali,windows,idea,postgres" alt="Tools">
 </p>
 
----
-
-## <img src="https://api.iconify.design/lucide:activity.svg?color=%238b949e" width="22" height="22" align="absmiddle" alt="">&nbsp; GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=lkohberg&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lkohberg&layout=compact&theme=tokyonight&hide_border=true&exclude_repo=stackoverflowed,celebra,right2privacy&hide=css" alt="Top languages">
-  
-</p>
 
 ---
 
